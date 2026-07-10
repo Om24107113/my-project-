@@ -1,0 +1,8 @@
+#include<stdio.h>
+Int main()
+{
+	 printf("hello world!This is Greeks forgeeks.org");
+	 printf("forgot to mention my name .i'm Om Ukirde Naam toh sunna hee hoga \n")
+	 printf("Hello! I'm Om Ukirdecolleague and we're working onthe same project ");
+	 return 0;
+}
